@@ -1,9 +1,8 @@
 # Agent guidance
 
-## dogesec brand kit
+## Brand and writing
 
-Before changing dogesec or dogesec product visuals, interfaces, marketing copy,
-or branded documentation, read the [brand kit agent entry point](https://muchdogesec.github.io/media_kit/llms.txt).
-Use the matching product's name, logos, colour tokens and positioning. The kit's
-[GitHub source](https://github.com/muchdogesec/media_kit) contains the same
-guidance and assets for pinned use.
+Before changing visual identity, interface text, or public-facing copy, read the
+relevant [brand and writing guide](https://github.com/muchdogesec/agent-guidance/tree/main/docs/brand) in the
+internal `muchdogesec/agent-guidance` repository. Use the [public brand kit](https://xn--8k8h.dogesec.com/)
+for logo files, colour tokens, and product names.
